@@ -5,3 +5,5 @@
 1. [COVID-19 Dashboard by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University (JHU)](https://data.humdata.org/dataset/novel-coronavirus-2019-ncov-cases)
 
 1. [List of COVID related datasets (from Reddit)](https://www.reddit.com/r/datasets/comments/exnzrd/coronavirus_datasets/) - need to look at each one to see if relevant
+
+1. [Tableau COVID-19 Data Hub](https://www.tableau.com/covid-19-coronavirus-data-resources)

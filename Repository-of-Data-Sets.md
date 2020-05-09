@@ -7,3 +7,5 @@
 1. [List of COVID related datasets (from Reddit)](https://www.reddit.com/r/datasets/comments/exnzrd/coronavirus_datasets/) - need to look at each one to see if relevant
 
 1. [Tableau COVID-19 Data Hub](https://www.tableau.com/covid-19-coronavirus-data-resources)
+
+1. [Github COVID datasets ](https://github.com/datasets/covid-19)
